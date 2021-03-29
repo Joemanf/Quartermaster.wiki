@@ -81,6 +81,19 @@
 * `questionId` references `questions` table
 * `tagId` references `tags` table
 
+## `userTags`
+
+| column name | data type | details               |
+| ----------- | --------- | --------------------- |
+| id          | integer   | not null, primary key |
+| userId      | integer   | not null, foreign key |
+| tagId       | integer   | not null, foreign key |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
+
+* `userId` references `users` table
+* `tagId` references `tags` table
+
 
 ## `likes`
 
